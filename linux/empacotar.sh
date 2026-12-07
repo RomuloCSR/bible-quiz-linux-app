@@ -1,12 +1,12 @@
 #!/bin/bash
-# empacotar.sh - gera release-1.0/BibleQuiz-Linux.tar.gz (pasta BibleQuiz com o programa
+# empacotar.sh - gera release-1.1/BibleQuiz-Linux.tar.gz (pasta BibleQuiz com o programa
 # bible-quiz, ui/, icone, install-menu.sh, uninstall.sh e README.txt).
 # A pasta ui/ e copiada de ui/ (raiz do repositorio) a cada vez (nao duplique a mao).
 # Uso (WSL, na raiz do repositorio):  bash linux/empacotar.sh [nome.tar.gz]
 set -e
 cd "$(dirname "$0")"
 NOME="${1:-BibleQuiz-Linux.tar.gz}"
-SAIDA="$(cd .. && pwd)/release-1.0"  # raiz deste repositorio
+SAIDA="$(cd .. && pwd)/release-1.1"  # raiz deste repositorio
 mkdir -p "$SAIDA"
 
 # Compila numa pasta do Linux (no disco do Windows as permissoes nao funcionam)
@@ -26,7 +26,7 @@ cp desinstalar.sh "$P/uninstall.sh"
 sed -i 's/\r$//' "$P/install-menu.sh" "$P/uninstall.sh"
 
 cat > "$P/README.txt" <<'EOF'
-Bible Quiz - Wisdom and Knowledge - App for Linux 1.0
+Bible Quiz - Wisdom and Knowledge - App for Linux 1.1
 
 TO OPEN
 Double-click "bible-quiz" (if it asks, choose "Run").
@@ -51,7 +51,7 @@ NEEDS
 Ubuntu 24.04 or newer, or another similar Linux.
 
 Bible text: WEB (public domain, ebible.org)
-Open project: https://github.com/RomuloCSR/bible-quiz
+Open project: https://github.com/RomuloCSR/bible-quiz-linux-app
 Site: https://www.biblialivre.app.br/bible-quiz/
 Free, no ads and no data collected.
 Found an error? Please report it only on GitHub, in the Issues tab.

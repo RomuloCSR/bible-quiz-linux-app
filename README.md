@@ -72,7 +72,7 @@ Everything the app needs is in this repository; nothing is read from other folde
 |---|---|
 | `ui/` | the quiz screen (HTML, CSS and JavaScript); `ui/dados/perguntas.js` is generated, do not edit it by hand |
 | `linux/src/app_linux.c` | the Linux window (GTK 3 + WebKitGTK 4.1) that opens `ui/index.html` |
-| `linux/compilar.sh` / `linux/empacotar.sh` | build `bible-quiz` / make `release-1.0/BibleQuiz-Linux.tar.gz` |
+| `linux/compilar.sh` / `linux/empacotar.sh` | build `bible-quiz` / make `release-1.1/BibleQuiz-Linux.tar.gz` |
 | `linux/instalar-menu.sh` / `linux/desinstalar.sh` | in the package: `install-menu.sh` / `uninstall.sh` |
 | `linux/testar-wslg.sh` | test in WSLg: opens each screen, saves a screenshot, tests install and uninstall |
 | `dados/perguntas-en/` | the questions, one JSON file per book (01-GEN to 66-REV) |
@@ -90,8 +90,8 @@ wsl -e bash linux/empacotar.sh
 wsl -e bash linux/testar-wslg.sh
 ```
 
-The check must say `RESULTADO: OK, iguais`. The package goes to `release-1.0/BibleQuiz-Linux.tar.gz` and the screenshots to
-`release-1.0/_capturas/` (both outside git). The app keeps its data in `~/.local/share/bible-quiz`.
+The check must say `RESULTADO: OK, iguais`. The package goes to `release-1.1/BibleQuiz-Linux.tar.gz` and the screenshots to
+`release-1.1/_capturas/` (both outside git). The app keeps its data in `~/.local/share/bible-quiz`.
 
 ## License
 

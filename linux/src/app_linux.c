@@ -1,5 +1,5 @@
 /* =============================================================================
-- PROJETO: Bible Quiz - Aplicativo para Linux 1.0
+- PROJETO: Bible Quiz - Aplicativo para Linux 1.1
 - OBJETIVO: Janela GTK + WebKitGTK que abre a tela única do quiz (ui/index.html).
 -           Estrutura copiada do Aplicativo Linux da Bíblia ARC-1911, sem kernel.
 - AUTOR: Romulo CSR (GitHub: RomuloCSR)

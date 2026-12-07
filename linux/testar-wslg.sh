@@ -4,10 +4,10 @@
 # Uso (PowerShell, na raiz do repositorio): wsl -e bash linux/testar-wslg.sh
 set -e
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz deste repositorio, onde quer que esteja
-CAP="$RAIZ/release-1.0/_capturas"
+CAP="$RAIZ/release-1.1/_capturas"
 T="$HOME/kc-bible-quiz-linux-app-teste"
 rm -rf "$T"; mkdir -p "$T" "$CAP"
-tar -xzf "$RAIZ/release-1.0/BibleQuiz-Linux.tar.gz" -C "$T"
+tar -xzf "$RAIZ/release-1.1/BibleQuiz-Linux.tar.gz" -C "$T"
 cd "$T/BibleQuiz"
 ls -l
 export DISPLAY="${DISPLAY:-:0}" WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/mnt/wslg/runtime-dir}"
